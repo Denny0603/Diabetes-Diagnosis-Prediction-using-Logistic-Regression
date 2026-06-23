@@ -1,6 +1,6 @@
 # Diabetes Diagnosis Prediction using Logistic Regression
 
-A concise, reproducible machine learning project that predicts whether a patient has diabetes using logistic regression. This repository contains data preparation, exploratory data analysis (EDA), model training, evaluation, and visualization — organized and documented for use in a portfolio or résumé.
+A concise, reproducible machine learning project that predicts whether a patient has diabetes using logistic regression. This repository contains data preparation, exploratory data analysis (EDA), model training, evaluation, and visualization
 
 ---
 
